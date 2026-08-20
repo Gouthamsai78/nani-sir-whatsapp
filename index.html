@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0b141a" />
+  <title>Natural Star Nani</title>
+  <link rel="icon" type="image/webp" href="OIP.webp" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="stage">
+    <main class="app" id="app">
+
+      <header class="chat-header">
+        <button class="icon-btn" id="backBtn" title="Back" aria-label="Back">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+        </button>
+        <button class="avatar-btn" id="avatarBtn" title="Nani's profile" aria-label="Nani's profile">
+          <img class="avatar" src="OIP.webp" alt="Natural Star Nani" />
+        </button>
+        <div class="header-meta">
+          <h1>Natural Star Nani</h1>
+          <p id="presence">online</p>
+        </div>
+        <div class="header-actions">
+          <button class="icon-btn" title="Video call" aria-label="Video call">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+          </button>
+          <button class="icon-btn" title="Voice call" aria-label="Voice call">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.24 1.02l-2.21 2.2z"/></svg>
+          </button>
+          <button class="icon-btn" title="Search" aria-label="Search">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/></svg>
+          </button>
+          <div class="menu-wrap">
+            <button class="icon-btn" id="moreBtn" title="Menu" aria-label="Menu">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm0 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg>
+            </button>
+            <div class="dropdown" id="dropdown" hidden>
+              <button data-action="settings">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96a7.03 7.03 0 0 0-1.62-.94l-.36-2.54a.48.48 0 0 0-.48-.41h-3.84a.48.48 0 0 0-.48.41l-.36 2.54c-.59.24-1.13.56-1.62.94l-2.39-.96a.49.49 0 0 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.25.41.48.41h3.84c.24 0 .44-.17.48-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32a.49.49 0 0 0-.12-.61l-2.01-1.58zM12 15.6A3.6 3.6 0 1 1 15.6 12 3.6 3.6 0 0 1 12 15.6z"/></svg>
+                <span>Settings</span>
+              </button>
+              <button data-action="theme">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.34 2.02a9 9 0 1 0 9.64 13.9A9 9 0 0 1 12.34 2.02z"/></svg>
+                <span>Toggle theme</span>
+              </button>
+              <button data-action="about">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 15h-2v-6h2zm0-8h-2V7h2z"/></svg>
+                <span>About</span>
+              </button>
+              <button data-action="clear">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M6 19a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7H6zM19 4h-3.5l-1-1h-5l-1 1H5v2h14z"/></svg>
+                <span>Clear chat</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="chat" id="chat">
+        <div class="messages" id="messages"></div>
+      </section>
+
+      <div class="suggestions" id="suggestions" hidden></div>
+
+      <footer class="composer" id="composer">
+        <button class="icon-btn" title="Emoji" aria-label="Emoji">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M11.99 2A10 10 0 1 0 22 12 10 10 0 0 0 11.99 2zM12 20a8 8 0 1 1 8-8 8 8 0 0 1-8 8zm-2-9.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0zm6 0a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0zm-7.9 5a5 5 0 0 0 7.8 0l-1.3-1.5a3.5 3.5 0 0 1-5.2 0z"/></svg>
+        </button>
+        <button class="icon-btn" title="Attach" aria-label="Attach">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M16.5 6v11.5a4 4 0 0 1-8 0V5a2.5 2.5 0 0 1 5 0v10.5a1 1 0 0 1-2 0V6h-1v9.5a2.5 2.5 0 0 0 5 0V5a4 4 0 0 0-8 0v12.5a5.5 5.5 0 0 0 11 0V6z"/></svg>
+        </button>
+        <div class="input-wrap">
+          <input id="input" type="text" placeholder="Message" autocomplete="off" autocapitalize="sentences" spellcheck="true" maxlength="4000" />
+        </div>
+        <button class="send-btn" id="sendBtn" title="Send" aria-label="Send" hidden>
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M3.4 20.4v-6.5L12 12 3.4 10.1v-6.5l18.2 8.4z"/></svg>
+        </button>
+        <button class="icon-btn mic-btn" id="micBtn" title="Voice message" aria-label="Voice message">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11z"/></svg>
+        </button>
+      </footer>
+
+      <div class="encryption">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 1a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2h-1V6a5 5 0 0 0-5-5zm-3 8V6a3 3 0 0 1 6 0v3z"/></svg>
+        <span>Messages are end-to-end encrypted. No one outside of this chat can read them.</span>
+      </div>
+
+    </main>
+
+    <aside class="stage-note">
+      <span class="pulse-dot"></span>
+      <span>Powered by <strong>Google Gemini</strong> · AI fan tribute to Natural Star Nani</span>
+    </aside>
+  </div>
+
+  <div class="modal-backdrop" id="settingsModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <div class="modal-header">
+        <h2 id="settingsTitle">Chat settings</h2>
+        <button class="icon-btn" id="closeSettings" title="Close" aria-label="Close">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M18.3 5.71 12 12l6.3 6.29-1.41 1.42L10.59 13.4 4.3 19.7 2.88 18.3 9.17 12 2.88 5.71 4.3 4.29l6.29 6.3 6.3-6.3z"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <label class="field">
+          <span class="field-label">Gemini API key</span>
+          <div class="key-row">
+            <input type="password" id="apiKey" placeholder="AIza..." autocomplete="off" spellcheck="false" />
+            <button class="icon-btn" id="toggleKey" title="Show / hide key" aria-label="Show or hide key">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17a5 5 0 1 1 5-5 5 5 0 0 1-5 5zm0-8a3 3 0 1 0 3 3 3 3 0 0 0-3-3z"/></svg>
+            </button>
+          </div>
+          <small class="hint">Get a free key at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>. It is stored only in your browser.</small>
+        </label>
+
+        <label class="field">
+          <span class="field-label">Model</span>
+          <select id="modelSelect" aria-label="Gemini model"></select>
+          <input type="text" id="customModel" placeholder="Custom model name (e.g. gemini-2.5-flash)" autocomplete="off" spellcheck="false" hidden />
+        </label>
+
+        <div class="field">
+          <span class="field-label">Theme</span>
+          <div class="theme-row" id="themeRow">
+            <button type="button" class="theme-btn" data-theme-value="dark">Dark</button>
+            <button type="button" class="theme-btn" data-theme-value="light">Light</button>
+          </div>
+        </div>
+
+        <button type="button" class="danger-btn" id="clearChatBtn">Clear chat</button>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="save-btn" id="saveSettings">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="aboutModal" hidden>
+    <div class="modal about" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+      <div class="modal-header">
+        <h2 id="aboutTitle">About</h2>
+        <button class="icon-btn" id="closeAbout" title="Close" aria-label="Close">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M18.3 5.71 12 12l6.3 6.29-1.41 1.42L10.59 13.4 4.3 19.7 2.88 18.3 9.17 12 2.88 5.71 4.3 4.29l6.29 6.3 6.3-6.3z"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <img class="about-avatar" src="OIP.webp" alt="Natural Star Nani" />
+        <p>An AI fan tribute that lets you chat with <strong>Natural Star Nani</strong> — the <em>"Pakkinti Abbayi"</em> of Telugu cinema.</p>
+        <p>Nani replies using the <strong>Google Gemini API</strong> with a persona tuned to his warm, conversational, code-switched style.</p>
+        <p class="disclaimer">This is a fan-made demo. Nani doesn't really read your messages — the AI does. 😄</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="save-btn" id="aboutClose">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/gemini.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>
